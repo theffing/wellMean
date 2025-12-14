@@ -1,0 +1,6 @@
+module CSDL2 [system] {
+    // Use the system-installed SDL2 header path (found via pkg-config)
+    header "SDL2/SDL.h"
+    link "SDL2"
+    export *
+}
